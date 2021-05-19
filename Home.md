@@ -1,1 +1,1 @@
-Welcome to the SVL Rover App.  This is a fairly simple app, and hopefully this documentation will answer any questions you may have.  For more detailed information, please read through the comments within the code itself. Good luck!
+Welcome to the SVL Rover App.  This is a fairly simple app, and hopefully this documentation will answer any questions you may have.  For more detailed information, I encourage you to read through the comments within the code itself. Good luck!
